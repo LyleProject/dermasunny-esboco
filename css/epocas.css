@@ -78,9 +78,13 @@
 /* ==========================================================================
    NATAL: festão de pinheiro, pisca-pisca, laço, bolas e guirlanda
    ========================================================================== */
+/* no celular, o topo encolhe um pouco para o botão do WhatsApp caber inteiro na primeira tela, junto com a faixa */
 @media (max-width: 959px) {
-  [data-tema="natal"] .hero__palco { --ah: clamp(214px, 32vh, 330px); --ah: clamp(214px, 32svh, 330px); --pt: 4rem; }
-  [data-tema="ano-novo"] .hero__palco { --ah: clamp(214px, 33vh, 330px); --ah: clamp(214px, 33svh, 330px); --pt: 4rem; }
+  [data-tema="natal"] .hero__palco { --ah: clamp(200px, 28vh, 330px); --ah: clamp(200px, 28svh, 330px); --pt: 3.75rem; }
+  [data-tema="ano-novo"] .hero__palco { --ah: clamp(200px, 27vh, 330px); --ah: clamp(200px, 27svh, 330px); --pt: 3.4rem; }
+  [data-tema="natal"] .hero__titulo, [data-tema="ano-novo"] .hero__titulo { font-size: clamp(2.4rem, 10.4vw, 4.2rem); }
+  [data-tema="natal"] .hero__sub, [data-tema="ano-novo"] .hero__sub { margin-top: .8rem; }
+  [data-tema="natal"] .hero__acoes, [data-tema="ano-novo"] .hero__acoes { margin-top: 1.25rem; }
 }
 
 .deco { animation: deco-entra 1.1s ease .45s both; }

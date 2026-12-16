@@ -235,8 +235,8 @@
     }
   }
   /* laço de veludo vermelho com borda dourada */
-  function laco(pai, x, y, larg) {
-    var id = 'lc' + (++uid), el = some(cria('span', 'laco', pai));
+  function laco(pai, x, y, larg, cls) {
+    var id = 'lc' + (++uid), el = some(cria('span', 'laco' + (cls ? ' ' + cls : ''), pai));
     el.style.cssText = 'left:' + x.toFixed(1) + 'px;top:' + y.toFixed(1) + 'px;width:' + larg.toFixed(1) + 'px';
     el.innerHTML = '<svg viewBox="0 0 140 114" aria-hidden="true"><defs>' +
       '<linearGradient id="' + id + 'a" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F2535D"/><stop offset=".5" stop-color="#C8141F"/><stop offset="1" stop-color="#7C0913"/></linearGradient>' +
@@ -300,7 +300,7 @@
     pintaEnfeites(ctx, pts, esp, rnd, movel ? 74 : 92, false);
     var cxA = some(cria('div', 'pisca deco', mold));
     luzesFestao(cxA, pts, esp, { passo: movel ? 25 : 30, esc: movel ? .9 : 1.05, rnd: rnd });
-    laco(mold, r, movel ? 6 : 9, limita(w * .27, 84, 128));
+    laco(mold, r, movel ? 6 : 9, limita(w * .27, 84, 128), 'deco');
   }
 
   /* guirlanda em volta da placa da porta (uma cópia em cada folha, idênticas) */
